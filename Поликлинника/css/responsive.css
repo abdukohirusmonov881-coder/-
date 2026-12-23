@@ -1,0 +1,2 @@
+@media(max-width:760px){header{position:static;gap:10px}header input{width:100%}nav{flex:none;width:100%}.hero{grid-template-columns:1fr}main{padding:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

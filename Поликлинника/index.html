@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Системаи навбати электронии дармонгоҳ</title>
+<link rel="icon" href="assets/images/logo.svg">
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header>
+ <a class="logo" href="#home"><img src="assets/images/logo.svg" alt="">Дармонгоҳ</a>
+ <nav><a href="#home">Главная</a><a href="#doctors">Врачи</a><a href="#book">Запись</a><a href="#my">Мои записи</a><a href="#admin">Админ</a></nav>
+ <input id="search" type="search" placeholder="Поиск врача" aria-label="Поиск врача">
+</header>
+<main>
+<section id="home">
+ <div class="hero">
+  <div><h1>Системаи навбати электронии дармонгоҳ</h1>
+  <p>Выберите врача и время дома. Придите к своему часу с номером талона.</p>
+  <a class="btn" href="#book">Записаться на приём</a></div>
+  <div class="ticket"><span>Свободно сегодня</span><b id="free"></b><span>мест для записи</span></div>
+ </div>
+ <h2>О поликлинике</h2><p>Семейная поликлиника с шестью специалистами. Приём с понедельника по субботу.</p>
+ <h2>Преимущества электронной очереди</h2>
+ <div class="grid"><div class="card">🕒 <b>Без ожидания</b><p>Вы знаете точное время приёма.</p></div><div class="card">🎫 <b>Свой номер</b><p>Талон выдаётся сразу после записи.</p></div><div class="card">↩️ <b>Лёгкая отмена</b><p>Отменённое время снова становится свободным.</p></div></div>
+ <h2>Наши врачи</h2><div class="grid" id="homeDocs"></div>
+ <h2>Контакты</h2><p>📍 г. Бустон (демо-адрес)<br>📞 +992 00 000 00 00 (демо)<br>✉️ info@example.com</p>
+</section>
+<section id="doctors"><h2>Врачи</h2><div class="grid" id="allDocs"></div></section>
+<section id="book"><h2>Запись на приём</h2>
+ <form id="form" class="card" novalidate>
+  <label>Имя и фамилия<input name="name" autocomplete="name"></label>
+  <label>Телефон<input name="phone" type="tel" placeholder="+992 90 123 45 67"></label>
+  <label>Специальность<select name="spec"></select></label>
+  <label>Врач<select name="doctor"></select></label>
+  <label>Дата<input name="date" type="date"></label>
+  <fieldset><legend>Свободное время</legend><div id="slots"></div></fieldset>
+  <p id="error" role="alert"></p>
+  <button class="btn">Подтвердить запись</button>
+ </form>
+</section>
+<section id="my"><h2>Мои записи</h2><div class="grid" id="myList"></div></section>
+<section id="admin"><h2>Кабинет администратора</h2>
+ <p class="note">Учебная демо-панель без пароля и защиты. Данные хранятся в localStorage этого браузера.</p>
+ <div class="grid" id="stats"></div><div class="grid" id="charts"></div>
+ <div class="filters"><input id="fText" type="search" placeholder="Пациент или телефон"><input id="fDate" type="date" aria-label="Дата"><select id="fDoc" aria-label="Врач"></select></div>
+ <div id="slotMap"></div><div class="scroll"><table id="table"></table></div>
+</section>
+</main>
+<footer>© 2026 Дармонгоҳ. Учебный проект.</footer>
+<dialog id="modal"><div id="modalBody"></div><form method="dialog"><button class="btn ghost" value="no">Закрыть</button><button class="btn" id="yes" value="yes">Да</button></form></dialog>
+<div id="toast" role="status"></div>
+<script src="js/storage.js"></script><script src="js/doctors.js"></script><script src="js/appointments.js"></script><script src="js/admin.js"></script><script src="js/app.js"></script>
+</body></html>
